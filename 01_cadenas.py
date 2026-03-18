@@ -29,5 +29,3 @@ print(frase[0:5:3])
 
 # Volteamos la palabra
 print(frase[::-1])
-
-print("Parte 3: Operaciónes con cadenas")
